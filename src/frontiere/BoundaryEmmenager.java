@@ -67,8 +67,8 @@ public class BoundaryEmmenager {
 				"Quelle est la force de potion la plus faible que vous produisez ?");
 		
 		questionPotionMax.append(
-				"Quelle est la force de potion la plus forte que vous produisez ?")
-		
+				"Quelle est la force de potion la plus forte que vous produisez ?");
+
 		int effetPotionMax = -1;
 		int effetPotionMin = -1;
 		
