@@ -20,6 +20,9 @@ public class ControlPrendreEtal {
 	public int prendreEtal(String nomVendeur, String produit, int nbProduit) {
 		Gaulois vendeur = village.trouverHabitant(nomVendeur);
 		int numeroEtal = village.installerVendeur(vendeur, produit, nbProduit);
+		if (numeroEtal != -1) {
+			numeroEtal++;
+		}
 		return numeroEtal;
 	}
 
